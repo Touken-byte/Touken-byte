@@ -18,12 +18,12 @@
 
 > *"Un commit a la vez."* 💗
 
-| | |
+| 💗 Categoría | Detalle |
 |---|---|
-| 🔭 **Trabajando en** | Mis primeros proyectos |
-| 🌱 **Aprendiendo** | Python, Linux, Git y Bash |
+| 🔭 **Trabajando en** | Sistemas paralelos, Django y Docker |
+| 🌱 **Aprendiendo** | Python, Django, Docker, Linux y Git |
 | 💻 **Mi setup** | Ubuntu en una HP Pavilion x360 |
-| 🎯 **Meta** | Crear mi primer proyecto completo |
+| 🎯 **Meta** | Desplegar mis proyectos y contribuir a open source |
 | 🌎 **Desde** | Bolivia 🇧🇴 |
 | 📫 **Contacto** | baronbarrerolizzyleyla@gmail.com |
 
