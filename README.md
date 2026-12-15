@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF69B4&height=220&section=header&text=Touken&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Bolivia%20%F0%9F%87%A7%F0%9F%87%B4&descSize=20&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF69B4&height=220&section=header&text=Touken&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Bolivia&descSize=20&descAlignY=60" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF69B4&center=true&vCenter=true&width=800&height=40&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Aprendiendo+Linux+y+programaci%C3%B3n+%F0%9F%90%A7;Estudiando+Python+d%C3%ADa+a+d%C3%ADa+%F0%9F%90%8D;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
 
