@@ -97,7 +97,7 @@
 - [ ] Escribir un README con capturas en cada proyecto
 - [ ] Aprender ramas y pull requests
 - [ ] Contribuir a un proyecto open source
-- [ ] Subir mis dotfiles
+- [x] Subir mis dotfiles
 
 <div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
 
