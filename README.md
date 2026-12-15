@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF69B4&height=220&section=header&text=Touken&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Bolivia&descSize=20&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&height=50&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Python,+Django+y+Docker+%F0%9F%90%8D%F0%9F%90%B3;Sistemas+paralelos+y+machine+learning+%E2%9A%A1;Linux+y+Ubuntu+todos+los+d%C3%ADas+%F0%9F%90%A7;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&height=50&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Python,+Django+y+Docker+%F0%9F%90%8D%F0%9F%90%B3;Sistemas+paralelos+y+machine+learning+%E2%9A%A1;Linux+y+Ubuntu+todos+los+d%C3%ADas+%F0%9F%90%A7;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
 
 <br>
 
@@ -103,15 +103,22 @@
 
 ## 🎧 Mi vibe para programar
 
-> *Electrónica tranquila, sonidos digitales y un poco de synthwave suave.* 🌸
+> *Electrónica tranquila, sonidos digitales y música de videojuegos.* 🌸
 
-<a href="PEGA_AQUI"><img src="https://img.shields.io/badge/Mi%20playlist-000000?style=for-the-badge&logo=spotify&logoColor=FF69B4" /></a>
+<div align="center">
 
-| Artista | Para escuchar |
-|---|---|
-| Tycho | *Dive* |
-| Carbon Based Lifeforms | *Hydroponic Garden* |
-| C418 | *Minecraft – Volume Alpha* |
+**🏔️ Ahora suena: Celeste (OST) — Lena Raine**
+*Empieza en "First Steps" (1:07)*
+
+<a href="https://www.youtube.com/watch?v=LcLvLVjVS5o&t=67s">
+  <img src="https://img.youtube.com/vi/LcLvLVjVS5o/hqdefault.jpg" width="320" alt="Celeste OST - Lena Raine" />
+</a>
+
+<br>
+
+<a href="https://www.youtube.com/watch?v=LcLvLVjVS5o&t=67s"><img src="https://img.shields.io/badge/Escuchar%20en%20YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF69B4" /></a>
+
+</div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
 
