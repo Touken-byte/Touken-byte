@@ -63,8 +63,9 @@
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| [traffic-sim-parallel-yacuiba](https://github.com/Touken-byte/traffic-sim-parallel-yacuiba) | Simulador de tráfico vehicular paralelo y distribuido | JavaScript, Python, Docker |
-| [proyecto-paralelos-equipo01](https://github.com/Touken-byte/proyecto-paralelos-equipo01) | Proyecto final de Sistemas Paralelos | C, Python, Docker, Make |
+| [Lencería Lizzy](https://github.com/Touken-byte/Lencer-a_Lizzy) | Tienda web de ropa: catálogo, pedidos con pago por QR, chat, panel de ventas, API REST y modelo de predicción de ventas | Python, Django, JavaScript, Machine Learning |
+| [traffic-sim-parallel-yacuiba](https://github.com/Touken-byte/traffic-sim-parallel-yacuiba) | Simulador de tráfico de Yacuiba con ejecución secuencial, multiprocessing y CUDA | Python, Node.js, Prisma, PostgreSQL, Docker |
+| [Guardianes del Chaco](https://github.com/Touken-byte/proyecto-paralelos-equipoXX) | Videojuego educativo y simulador paralelo de incendios forestales, en un clúster Docker de 3 nodos | C++, OpenMP, MPI, Python, Docker |
 | [syslab-multicontainer-app_practica_2](https://github.com/Touken-byte/syslab-multicontainer-app_practica_2) | Despliegue multi-contenedor: backend, frontend y PostgreSQL con Prisma ORM | JavaScript, Docker, PostgreSQL |
 | [gestion-proyectos-django](https://github.com/Touken-byte/gestion-proyectos-django) | Sistema web para gestionar proyectos, empleados, tareas y asignaciones | Python, Django, HTML |
 | [Simulador_Vehicular](https://github.com/Touken-byte/Simulador_Vehicular) | Simulador para Sistemas Paralelos | Python, Docker |
@@ -86,8 +87,7 @@
 | Cuándo | Qué hice |
 |---|---|
 | 🌸 **Abr 2026** | Mi primer sistema web subido a GitHub: PHP y Laravel |
-| 🐍 **Jun 2026** | Primeras apps con Python y JavaScript |
-| 🐳 **Jun – Jul 2026** | Mis primeros contenedores con Docker, TypeScript y Django |
+| 🐳 **Jun – Jul 2026** | Mi tienda web Lencería Lizzy con Django y mis primeros contenedores con Docker y TypeScript |
 | ⚡ **Ago – Sep 2026** | Sistemas paralelos: simuladores, PostgreSQL y multi-contenedor |
 | 🔥 **Nov 2026** | Proyecto final en C, C++ y Python, y trivia en red |
 | 💗 **Dic 2026** | Django, prácticas de MERN y este perfil |
