@@ -2,12 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF69B4&height=220&section=header&text=Touken&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Bolivia&descSize=20&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF69B4&center=true&vCenter=true&width=800&height=40&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Aprendiendo+Linux+y+programaci%C3%B3n+%F0%9F%90%A7;Estudiando+Python+d%C3%ADa+a+d%C3%ADa+%F0%9F%90%8D;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF69B4&center=true&vCenter=true&width=800&height=40&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Python,+Django+y+Docker+%F0%9F%90%8D%F0%9F%90%B3;Sistemas+paralelos+y+machine+learning+%E2%9A%A1;Linux+y+Ubuntu+todos+los+d%C3%ADas+%F0%9F%90%A7;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
 
 <br>
 
 <a href="mailto:baronbarrerolizzyleyla@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=FF69B4" /></a>
-<a href="https://github.com/Touken-byte"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF69B4" /></a>
+<a href="https://github.com/Touken-byte?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-000000?style=for-the-badge&logo=github&logoColor=FF69B4" /></a>
 <img src="https://komarev.com/ghpvc/?username=Touken-byte&color=FF69B4&style=for-the-badge&label=VISITAS" />
 
 </div>
@@ -18,12 +18,12 @@
 
 > *"Un commit a la vez."* 💗
 
-| 💗 Categoría | Detalle |
+| Categoría | Detalle |
 |---|---|
-| 🔭 **Trabajando en** | Sistemas paralelos, Django y Docker |
-| 🌱 **Aprendiendo** | Python, Django, Docker, Linux y Git |
+| 🔭 **Trabajando en** | Sistemas paralelos, web con Django y despliegue con Docker |
+| 🌱 **Aprendiendo** | Machine learning, Node.js (MERN) y TypeScript |
 | 💻 **Mi setup** | Ubuntu en una HP Pavilion x360 |
-| 🎯 **Meta** | Desplegar mis proyectos y contribuir a open source |
+| 🎯 **Meta** | Contribuir a proyectos open source |
 | 🌎 **Desde** | Bolivia 🇧🇴 |
 | 📫 **Contacto** | baronbarrerolizzyleyla@gmail.com |
 
@@ -33,26 +33,71 @@
 
 <p>
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/Laravel-000000?style=for-the-badge&logo=laravel&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FF69B4" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/Prisma-000000?style=for-the-badge&logo=prisma&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=FF69B4" />
   <img src="https://img.shields.io/badge/Ubuntu-000000?style=for-the-badge&logo=ubuntu&logoColor=FF69B4" />
   <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FF69B4" />
+  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=FF69B4" />
   <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FF69B4" />
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF69B4" />
-  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=FF69B4" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=FF69B4" />
-  <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FF69B4" />
 </p>
 
 ---
 
-## 🗺️ Mi hoja de ruta
+## 🚀 Mis proyectos
 
-- [x] Crear mi perfil de GitHub
-- [x] Configurar Git y GitHub CLI en Ubuntu
-- [x] Diseñar mi README
-- [ ] Subir mi primer proyecto en Python
-- [ ] Escribir mis primeros scripts de Bash
-- [ ] Aprender a usar ramas y pull requests
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| [traffic-sim-parallel-yacuiba](https://github.com/Touken-byte/traffic-sim-parallel-yacuiba) | Simulador de tráfico vehicular paralelo y distribuido | JavaScript, Python, Docker |
+| [proyecto-paralelos-equipo01](https://github.com/Touken-byte/proyecto-paralelos-equipo01) | Proyecto final de Sistemas Paralelos | C, Python, Docker, Make |
+| [syslab-multicontainer-app_practica_2](https://github.com/Touken-byte/syslab-multicontainer-app_practica_2) | Despliegue multi-contenedor: backend, frontend y PostgreSQL con Prisma ORM | JavaScript, Docker, PostgreSQL |
+| [gestion-proyectos-django](https://github.com/Touken-byte/gestion-proyectos-django) | Sistema web para gestionar proyectos, empleados, tareas y asignaciones | Python, Django, HTML |
+| [Simulador_Vehicular](https://github.com/Touken-byte/Simulador_Vehicular) | Simulador para Sistemas Paralelos | Python, Docker |
+| [trivia-en-red](https://github.com/Touken-byte/trivia-en-red) | Proyecto final de Tecnología en Programación en Red | Python, HTML, Shell |
+| [Inmobiliaria_terrenos_lotes](https://github.com/Touken-byte/Inmobiliaria_terrenos_lotes) | Sistema de gestión de terrenos y lotes 🏡 | PHP, Laravel, JavaScript |
+| [taller2-practicas-ml](https://github.com/Touken-byte/taller2-practicas-ml) | Prácticas de machine learning y análisis exploratorio de datos | Python, Jupyter |
+
+### 📚 Cursos y prácticas
+
+| Proyecto | Origen |
+|---|---|
+| [proshop-v2-practica](https://github.com/Touken-byte/proshop-v2-practica) | Curso MERN eCommerce de Brad Traversy, con mis modificaciones |
+| [nodejs-shopping-cart-practica](https://github.com/Touken-byte/nodejs-shopping-cart-practica) | Carrito en Node.js/Express basado en un proyecto de ruslanzharkov, con mis modificaciones |
+
+---
+
+## 🗺️ Mi camino
+
+| Cuándo | Qué hice |
+|---|---|
+| 🌸 **Abr 2026** | Mi primer sistema web subido a GitHub: PHP y Laravel |
+| 🐍 **Jun 2026** | Primeras apps con Python y JavaScript |
+| 🐳 **Jun – Jul 2026** | Mis primeros contenedores con Docker, TypeScript y Django |
+| ⚡ **Ago – Sep 2026** | Sistemas paralelos: simuladores, PostgreSQL y multi-contenedor |
+| 🔥 **Nov 2026** | Proyecto final en C, C++ y Python, y trivia en red |
+| 💗 **Dic 2026** | Django, prácticas de MERN y este perfil |
+
+**Lo que sigue**
+
+- [ ] Escribir un README con capturas en cada proyecto
+- [ ] Aprender ramas y pull requests
 - [ ] Contribuir a un proyecto open source
+- [ ] Subir mis dotfiles
 
 ---
 
@@ -67,9 +112,6 @@
 
 <img src="https://streak-stats.demolab.com?user=Touken-byte&background=000000&ring=FF69B4&fire=FF1493&currStreakLabel=FF69B4&sideLabels=FF69B4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&stroke=FF69B4&border=FF69B4" />
 
-<br>
-
-
 </div>
 
 ---
@@ -81,11 +123,11 @@ Este perfil lo armé desde la terminal de Ubuntu, sin tocar el editor web de Git
 </details>
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/output/snake.svg" width="95%" />
+</div>
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:000000&height=120&section=footer" width="100%" />
 
 </div>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/output/snake.svg" width="95%" />
-</div>
-
