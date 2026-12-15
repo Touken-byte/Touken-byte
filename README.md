@@ -70,7 +70,7 @@
 | [gestion-proyectos-django](https://github.com/Touken-byte/gestion-proyectos-django) | Sistema web para gestionar proyectos, empleados, tareas y asignaciones | Python, Django, HTML |
 | [Simulador_Vehicular](https://github.com/Touken-byte/Simulador_Vehicular) | Simulador para Sistemas Paralelos | Python, Docker |
 | [trivia-en-red](https://github.com/Touken-byte/trivia-en-red) | Proyecto final de Tecnología en Programación en Red | Python, HTML, Shell |
-| [Inmobiliaria_terrenos_lotes](https://github.com/Touken-byte/Inmobiliaria_terrenos_lotes) | Sistema de gestión de terrenos y lotes 🏡 | PHP, Laravel, JavaScript |
+| [Inmobiliaria_terrenos_lotes](https://github.com/Touken-byte/Inmobiliaria_terrenos_lotes) | Plataforma inmobiliaria: catálogo de terrenos, lotes y alquileres, chat, visitas y trámite legal 🏡 | PHP, Laravel, MySQL, JavaScript |
 | [taller2-practicas-ml](https://github.com/Touken-byte/taller2-practicas-ml) | Prácticas de machine learning y análisis exploratorio de datos | Python, Jupyter |
 
 ### 📚 Cursos y prácticas
