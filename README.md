@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF69B4&height=220&section=header&text=Touken&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Bolivia&descSize=20&descAlignY=60" width="100%" />
+<img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-banner.svg" width="100%" alt="Touken" />
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&height=50&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Python,+Django+y+Docker+%F0%9F%90%8D%F0%9F%90%B3;Sistemas+paralelos+y+machine+learning+%E2%9A%A1;Linux+y+Ubuntu+todos+los+d%C3%ADas+%F0%9F%90%A7;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
+<img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-typing.svg" alt="Texto animado" />
 
 <br>
 
