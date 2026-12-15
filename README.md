@@ -69,7 +69,6 @@
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Touken-byte&bg_color=000000&color=FF69B4&line=FF1493&point=FFFFFF&area=true&area_color=FF69B4&hide_border=true" width="95%" />
 
 </div>
 
