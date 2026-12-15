@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF69B4&height=220&section=header&text=Touken&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Bolivia&descSize=20&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF69B4&center=true&vCenter=true&width=800&height=40&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Python,+Django+y+Docker+%F0%9F%90%8D%F0%9F%90%B3;Sistemas+paralelos+y+machine+learning+%E2%9A%A1;Linux+y+Ubuntu+todos+los+d%C3%ADas+%F0%9F%90%A7;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&height=50&lines=Hola,+bienvenido+a+mi+perfil+%F0%9F%92%97;Python,+Django+y+Docker+%F0%9F%90%8D%F0%9F%90%B3;Sistemas+paralelos+y+machine+learning+%E2%9A%A1;Linux+y+Ubuntu+todos+los+d%C3%ADas+%F0%9F%90%A7;Siempre+construyendo+algo+nuevo+%E2%9C%A8" />
 
 <br>
 
@@ -27,7 +27,7 @@
 | 🌎 **Desde** | Bolivia 🇧🇴 |
 | 📫 **Contacto** | baronbarrerolizzyleyla@gmail.com |
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
 
 ## 💗 Tecnologías
 
@@ -57,7 +57,7 @@
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF69B4" />
 </p>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
 
 ## 🚀 Mis proyectos
 
@@ -80,7 +80,7 @@
 | [proshop-v2-practica](https://github.com/Touken-byte/proshop-v2-practica) | Curso MERN eCommerce de Brad Traversy, con mis modificaciones |
 | [nodejs-shopping-cart-practica](https://github.com/Touken-byte/nodejs-shopping-cart-practica) | Carrito en Node.js/Express basado en un proyecto de ruslanzharkov, con mis modificaciones |
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
 
 ## 🗺️ Mi camino
 
@@ -99,7 +99,21 @@
 - [ ] Contribuir a un proyecto open source
 - [ ] Subir mis dotfiles
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
+
+## 🎧 Mi vibe para programar
+
+> *Electrónica tranquila, sonidos digitales y un poco de synthwave suave.* 🌸
+
+<a href="PEGA_AQUI"><img src="https://img.shields.io/badge/Mi%20playlist-000000?style=for-the-badge&logo=spotify&logoColor=FF69B4" /></a>
+
+| Artista | Para escuchar |
+|---|---|
+| Tycho | *Dive* |
+| Carbon Based Lifeforms | *Hydroponic Garden* |
+| C418 | *Minecraft – Volume Alpha* |
+
+<div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
 
 ## 📊 Estadísticas
 
@@ -114,7 +128,7 @@
 
 </div>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Touken-byte/Touken-byte/main/assets/pixel-divider.svg" width="90%" /></div>
 
 <details>
 <summary>💖 Un dato curioso (haz clic)</summary>
